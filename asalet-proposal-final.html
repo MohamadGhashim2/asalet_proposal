@@ -1,0 +1,1817 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الخطة التسويقية الشاملة — مندي أصالة</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        font-size: 15px;
+        line-height: 1.8;
+        color: #1e1009;
+        background: #fff;
+      }
+      .page {
+        width: min(920px, 94vw);
+        margin: 0 auto;
+        padding: 36px 0 56px;
+      }
+
+      /* COVER */
+      .cover {
+        border: 2px solid #5b1c24;
+        border-radius: 10px;
+        padding: 38px 32px;
+        margin-bottom: 30px;
+        background: #fdf9f4;
+      }
+      .cover img {
+        height: 76px;
+        display: block;
+        margin-bottom: 18px;
+      }
+      .cover h1 {
+        font-size: 25px;
+        font-weight: 900;
+        color: #5b1c24;
+        margin-bottom: 6px;
+        line-height: 1.3;
+      }
+      .cover .sub {
+        font-size: 15px;
+        color: #a65f0c;
+        font-weight: 700;
+        margin-bottom: 14px;
+      }
+      .cover p {
+        font-size: 14px;
+        color: #3a2a10;
+        max-width: 680px;
+      }
+      .cover-meta {
+        margin-top: 20px;
+        padding-top: 14px;
+        border-top: 1px solid #d7b895;
+        font-size: 13px;
+        color: #7f6654;
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      /* SECTIONS */
+      .sec {
+        margin-bottom: 32px;
+      }
+      .sec-title {
+        font-size: 18px;
+        font-weight: 900;
+        color: #5b1c24;
+        border-bottom: 2px solid #5b1c24;
+        padding-bottom: 6px;
+        margin-bottom: 14px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .sec-num {
+        background: #5b1c24;
+        color: #fff;
+        font-size: 12px;
+        font-weight: 900;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      h3 {
+        font-size: 15px;
+        font-weight: 800;
+        color: #3a1008;
+        margin: 14px 0 6px;
+      }
+      p {
+        margin-bottom: 9px;
+        color: #2a1a10;
+      }
+
+      .note {
+        background: #fdf3e3;
+        border-right: 3px solid #d9892c;
+        padding: 10px 14px;
+        border-radius: 0 6px 6px 0;
+        font-size: 13.5px;
+        color: #4a2800;
+        margin: 10px 0;
+      }
+      .imp {
+        background: #fef0f0;
+        border-right: 3px solid #5b1c24;
+        padding: 10px 14px;
+        border-radius: 0 6px 6px 0;
+        font-size: 13.5px;
+        color: #3a0808;
+        margin: 10px 0;
+      }
+      .ok {
+        background: #e8f5ee;
+        border-right: 3px solid #2e8b57;
+        padding: 10px 14px;
+        border-radius: 0 6px 6px 0;
+        font-size: 13.5px;
+        color: #1a4a28;
+        margin: 10px 0;
+      }
+
+      /* TABLES */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 10px 0;
+        font-size: 14px;
+      }
+      th {
+        background: #5b1c24;
+        color: #fff;
+        padding: 9px 10px;
+        text-align: right;
+        font-weight: 700;
+      }
+      td {
+        padding: 9px 10px;
+        border-bottom: 1px solid #e8d8c0;
+        text-align: right;
+        vertical-align: top;
+      }
+      tr:nth-child(even) td {
+        background: #fdf8f2;
+      }
+
+      /* GOAL BOXES */
+      .goal-row {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 12px;
+        margin: 12px 0;
+      }
+      .gbox {
+        border: 1px solid #e8d8c0;
+        border-radius: 8px;
+        padding: 14px;
+        background: #fdf8f2;
+        text-align: center;
+      }
+      .gbox .gval {
+        font-size: 28px;
+        font-weight: 900;
+        color: #5b1c24;
+        display: block;
+        line-height: 1.1;
+      }
+      .gbox .gval.ok {
+        color: #2e8b57;
+      }
+      .gbox .gval.warn {
+        color: #bb6b00;
+      }
+      .gbox .glbl {
+        font-size: 12.5px;
+        color: #5a3820;
+        margin-top: 4px;
+      }
+
+      /* TIMELINE */
+      .tl {
+        margin: 10px 0;
+      }
+      .tl-row {
+        display: flex;
+        gap: 0;
+        margin-bottom: 8px;
+      }
+      .tl-week {
+        background: #5b1c24;
+        color: #fff;
+        font-weight: 800;
+        font-size: 12px;
+        padding: 10px 12px;
+        border-radius: 6px 0 0 6px;
+        min-width: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        flex-shrink: 0;
+      }
+      .tl-body {
+        background: #fdf8f2;
+        border: 1px solid #e8d8c0;
+        border-right: none;
+        padding: 10px 14px;
+        border-radius: 0 6px 6px 0;
+        flex: 1;
+        font-size: 14px;
+      }
+      .tl-body strong {
+        color: #5b1c24;
+      }
+
+      /* VIDEO TYPE CARDS */
+      .vgrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 12px;
+        margin: 12px 0;
+      }
+      .vcard {
+        border-radius: 10px;
+        padding: 14px;
+        border: 1px solid;
+      }
+      .vcard.asmr {
+        background: #fef9ee;
+        border-color: #d4a040;
+      }
+      .vcard.pov {
+        background: #eef4fe;
+        border-color: #5080c8;
+      }
+      .vcard.bts {
+        background: #f0f8ee;
+        border-color: #508050;
+      }
+      .vcard.edu {
+        background: #f8f0fe;
+        border-color: #9060c0;
+      }
+      .vcard.cmp {
+        background: #fef0f8;
+        border-color: #c06080;
+      }
+      .vcard.soc {
+        background: #f0f8f8;
+        border-color: #408888;
+      }
+      .vcard.promo {
+        background: #fff4ec;
+        border-color: #c07040;
+      }
+      .vcard .vtype {
+        font-size: 11px;
+        font-weight: 900;
+        letter-spacing: 0.06em;
+        margin-bottom: 6px;
+      }
+      .vcard .vtitle {
+        font-size: 15px;
+        font-weight: 800;
+        color: #1e1009;
+        margin-bottom: 6px;
+      }
+      .vcard .vdesc {
+        font-size: 13px;
+        color: #3a2a10;
+      }
+
+      /* DUAL CALENDAR */
+      .dual-cal th {
+        font-size: 13px;
+      }
+      .dual-cal td {
+        font-size: 13px;
+        vertical-align: top;
+      }
+      .day-tag {
+        display: inline-block;
+        background: #5b1c24;
+        color: #fff;
+        font-size: 11px;
+        font-weight: 800;
+        padding: 2px 7px;
+        border-radius: 4px;
+        margin-bottom: 4px;
+      }
+
+      /* BUDGET */
+      .bgrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 12px;
+        margin: 12px 0;
+      }
+      .bcard {
+        border: 1px solid #e8d8c0;
+        border-radius: 8px;
+        padding: 14px;
+        background: #fdf8f2;
+      }
+      .bcard .bamt {
+        font-size: 22px;
+        font-weight: 900;
+        color: #5b1c24;
+        display: block;
+      }
+      .bcard .blbl {
+        font-size: 13px;
+        color: #5a3820;
+      }
+      .bcard .bsub {
+        font-size: 12px;
+        color: #7f6654;
+        margin-top: 3px;
+      }
+
+      /* IDEA PILLS */
+      .ideas-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 10px;
+        margin: 10px 0;
+      }
+      .idea-item {
+        border-right: 4px solid;
+        border-radius: 0 8px 8px 0;
+        padding: 10px 12px;
+        font-size: 14px;
+      }
+      .idea-item.fast {
+        border-color: #2e8b57;
+        background: #e8f5ee;
+      }
+      .idea-item.mid {
+        border-color: #d9892c;
+        background: #fdf3e3;
+      }
+      .idea-item.slow {
+        border-color: #4a7ad4;
+        background: #eef3fe;
+      }
+      .idea-item .itag {
+        font-size: 11px;
+        font-weight: 900;
+        margin-bottom: 4px;
+      }
+      .idea-item .itag.fast {
+        color: #1a6030;
+      }
+      .idea-item .itag.mid {
+        color: #7a4000;
+      }
+      .idea-item .itag.slow {
+        color: #1a3e7a;
+      }
+      .idea-item strong {
+        color: #1e1009;
+      }
+
+      /* OL/UL */
+      ol.steps,
+      ul.bullets {
+        padding-right: 22px;
+        margin: 8px 0;
+      }
+      ol.steps li,
+      ul.bullets li {
+        margin-bottom: 7px;
+      }
+
+      /* SCRIPT */
+      .script {
+        background: #fff;
+        border: 1px dashed #d9892c;
+        border-radius: 8px;
+        padding: 12px 14px;
+        margin: 8px 0;
+        font-size: 14px;
+        white-space: pre-line;
+        color: #2a1a10;
+      }
+      .script .slbl {
+        display: inline-block;
+        background: #5b1c24;
+        color: #fff;
+        font-size: 11px;
+        font-weight: 700;
+        padding: 2px 8px;
+        border-radius: 4px;
+        margin-bottom: 6px;
+      }
+
+      footer {
+        margin-top: 36px;
+        padding-top: 14px;
+        border-top: 1px solid #e0cdb5;
+        font-size: 12px;
+        color: #9a7a60;
+        text-align: center;
+      }
+
+      @media print {
+        .sec,
+        .vcard,
+        .bcard,
+        .idea-item,
+        .tl-row,
+        .gbox,
+        .note,
+        .imp,
+        .ok,
+        table {
+          break-inside: avoid;
+          page-break-inside: avoid;
+        }
+        h3,
+        .sec-title {
+          break-after: avoid;
+        }
+        .page {
+          padding: 12px 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <!-- COVER -->
+      <div class="cover">
+        <img src="asalet-logo.png" alt="Asalet Mandi" />
+        <div class="sub">الخطة التسويقية الشاملة</div>
+        <h1>مطعم مندي أصالة — كايا شهير، باشاك شهير — إسطنبول</h1>
+        <p>
+          وثيقة عمل متكاملة تجمع بين التشخيص الواقعي، خطة التنفيذ خطوة بخطوة،
+          استراتيجية المحتوى والتصوير، وبنك الأفكار المرتّب حسب الأولوية. الهدف:
+          رفع المبيعات، استرجاع الزبائن، والتفوق على المنافسين في نفس المنطقة .
+        </p>
+        <div class="cover-meta">
+          <span>الموقع: Park Mavera 2، الطابق الثاني، كايا شهير</span>
+          <span>مدة الخطة: 30 يوم</span>
+        </div>
+      </div>
+
+      <!-- 1. CURRENT SITUATION -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">1</span>الوضع الحالي للمطعم
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>المعطى</th>
+              <th>التفاصيل</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>تقييم Google</td>
+              <td>4.3 من 5 — 339 مراجعة</td>
+            </tr>
+            <tr>
+              <td>الجلسات</td>
+              <td>~10 جلسات عربية أرضية</td>
+            </tr>
+            <tr>
+              <td>Instagram</td>
+              <td>~79 منشور، 775 متابع — متوقف منذ فترة</td>
+            </tr>
+            <tr>
+              <td>TikTok / Facebook</td>
+              <td>موجودان لكن غير نشطَين</td>
+            </tr>
+            <tr>
+              <td>رقم الهاتف</td>
+              <td>
+                +90 551 071 51 70 — يظهر مختلفاً على Yandex (يحتاج تصحيح فوري)
+              </td>
+            </tr>
+            <tr>
+              <td>المنيو</td>
+              <td>متاح عبر qrlist.app/asala</td>
+            </tr>
+            <tr>
+              <td>سجلات مبيعات</td>
+              <td>غير مفعّلة — أول خطوة في التنفيذ</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="note">
+          الوضع الإيجابي: تقييم 4.3 مع 339 مراجعة هو أصل قوي يمكن البناء عليه.
+          للوصول إلى 4.5 يحتاج المطعم
+          <strong>136 تقييماً جديداً بـ5 نجوم على الأقل</strong>.
+        </div>
+      </div>
+
+      <!-- 2. COMPETITORS -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">2</span>تحليل المنافسين في كايا شهير
+        </div>
+        <p>
+          السوق في كايا شهير تنافسي جداً — الأسعار والجودة متقاربة بين معظم
+          المطاعم.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>المطعم</th>
+              <th>التقييم (تحقق يدوياً)</th>
+              <th>نقطة قوته</th>
+              <th>نقطة ضعفه</th>
+              <th>نتعلمه</th>
+              <th>روابطهم</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>بيت الشواية</strong><br /></td>
+              <td>4.4 296 مراجعة</td>
+              <td>ظهور بصري أقوى من الشارع</td>
+              <td>اختفاء عن السوشيل ميديا</td>
+              <td>الأولوية: حل مشكلة الظهور من الشارع بلافتات واضحة</td>
+              <td>
+                <a
+                  href="https://www.google.com/search?q=%D9%85%D8%B7%D8%B9%D9%85+%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D9%8A%D8%A9&sca_esv=03ceab4245dd51f1&sxsrf=ANbL-n4NOxCES6bCHiom9gBzG-2QXO0PiQ%3A1778324666049&ei=uhT_afHZAtGBxc8Ps4_w6Ac&ved=0ahUKEwjxno_Qh6yUAxXRQPEDHbMHHH0Q4dUDCBA&uact=5&oq=%D9%85%D8%B7%D8%B9%D9%85+%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D9%8A%D8%A9&gs_lp=Egxnd3Mtd2l6LXNlcnAiHtmF2LfYudmFINio2YrYqiDYp9mE2LTZiNin2YrYqTIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzINEAAYgAQYigUYQxiwAzINEAAYgAQYigUYQxiwA0igG1DVB1jEGXABeACQAQCYAckBoAHbEKoBBjEuMTUuMbgBA8gBAPgBAZgCEaACoRHCAg0QIxjwBRiABBiKBRgnwgIKECMYgAQYigUYJ8ICExAuGIAEGIoFGMcBGK8BGI4FGCfCAgQQIxgnwgIFEC4YgATCAgUQABiABMICExAuGK8BGMcBGIAEGIoFGI4FGCfCAgoQABiABBgUGIcCwgILEC4YgAQYxwEYrwHCAg4QLhiABBjHARivARiOBcICERAuGIAEGMsBGMcBGK8BGI4FwgIOEC4YgAQYywEYxwEYrwHCAggQABiABBjLAcICDhAuGK8BGMcBGMsBGIAEwgIKEAAYgAQYywEYCpgDAOIDBRIBMSBAiAYBkAYKkgcGMi4xMy4yoAeQrgKyBwYxLjEzLjK4B5ARwgcHMi04LjguMcgHmAGACAE&sclient=gws-wiz-serp"
+                  target="_blank"
+                  >روابط حسابات بيت شواية</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td><strong>مطعم البركة</strong></td>
+              <td>4.7 1,909 مراجعة</td>
+              <td>
+                -<a
+                  href="https://barakarestaurant.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnakEi57ucVyZtn_SU1FeOi-9IjJ8ld3-l7juWA6ejQM0e6SxbygmDHAsMikM_aem_0vbJF7qAsHQwQxOvRoBJuA"
+                  >لديهم 360 تصوير امام المحل
+                </a>
+                <a
+                  href="https://linktr.ee/albaraka_resturant?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnbgkoAaXj2ElR7aaWsKZwcfOAgX5EoVeemDQJBvzsPCSbEXnUo5v5g0xGTE0_aem_Dq8UpqXTBGnVxXKBhMd_5g"
+                  >لينك تري</a
+                >
+                محتوى بصري وإبداعي على السوشيال ميديا
+              </td>
+              <td></td>
+              <td>نأخذ الافكار البصرية</td>
+              <td>
+                <a
+                  href="https://www.google.com/search?q=%D9%85%D8%B7%D8%B9%D9%85+%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D9%8A%D8%A9&sca_esv=03ceab4245dd51f1&sxsrf=ANbL-n4NOxCES6bCHiom9gBzG-2QXO0PiQ%3A1778324666049&ei=uhT_afHZAtGBxc8Ps4_w6Ac&ved=0ahUKEwjxno_Qh6yUAxXRQPEDHbMHHH0Q4dUDCBA&uact=5&oq=%D9%85%D8%B7%D8%B9%D9%85+%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D9%8A%D8%A9&gs_lp=Egxnd3Mtd2l6LXNlcnAiHtmF2LfYudmFINio2YrYqiDYp9mE2LTZiNin2YrYqTIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzINEAAYgAQYigUYQxiwAzINEAAYgAQYigUYQxiwA0igG1DVB1jEGXABeACQAQCYAckBoAHbEKoBBjEuMTUuMbgBA8gBAPgBAZgCEaACoRHCAg0QIxjwBRiABBiKBRgnwgIKECMYgAQYigUYJ8ICExAuGIAEGIoFGMcBGK8BGI4FGCfCAgQQIxgnwgIFEC4YgATCAgUQABiABMICExAuGK8BGMcBGIAEGIoFGI4FGCfCAgoQABiABBgUGIcCwgILEC4YgAQYxwEYrwHCAg4QLhiABBjHARivARiOBcICERAuGIAEGMsBGMcBGK8BGI4FwgIOEC4YgAQYywEYxwEYrwHCAggQABiABBjLAcICDhAuGK8BGMcBGMsBGIAEwgIKEAAYgAQYywEYCpgDAOIDBRIBMSBAiAYBkAYKkgcGMi4xMy4yoAeQrgKyBwYxLjEzLjK4B5ARwgcHMi04LjguMcgHmAGACAE&sclient=gws-wiz-serp"
+                  target="_blank"
+                  >روابط حسابات مطعم البركة</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td><strong>مطعم مندي ميدان</strong></td>
+              <td>4.7 3,144 مراجعة</td>
+              <td>
+                اسم معروف في المنطقة-تقييمات عالية جداً في قوقل ماب
+                <a
+                  href="https://www.tiktok.com/@al_ha210/video/7635759233249594631"
+                  >UGC في تيك توك قبل خمس ايام يعني تفاعل مستمر في تيك توك</a
+                >
+                -واضح بصرياً في منطقة مزدحمة -تعليقات اجنبية في قوقل ماب
+              </td>
+              <td></td>
+              <td>نتفوق بالمحتوى والقصة</td>
+              <td>
+                <a
+                  href="https://www.google.com/search?q=%D9%85%D8%B7%D8%B9%D9%85+%D9%85%D9%86%D8%AF%D9%8A+%D9%85%D9%8A%D8%AF%D8%A7%D9%86+%D9%83%D8%A7%D9%8A%D8%A7+%D8%B4%D9%87%D9%8A%D8%B1&oq=%D9%85%D8%B7%D8%B9%D9%85+%D9%85%D9%86%D8%AF%D9%8A+%D9%85%D9%8A%D8%AF%D8%A7%D9%86+%D9%83%D8%A7%D9%8A%D8%A7+%D8%B4%D9%87%D9%8A%D8%B1&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORifBTIHCAEQIRigAdIBCDIyNTdqMGo5qAIGsAIB8QVcF24q8pUnJg&sourceid=chrome&ie=UTF-8"
+                  target="_blank"
+                  >روابط حسابات مطعم مندي ميدان</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td><strong>مطعم حضرموت</strong></td>
+              <td>4.7 358 مراجعة</td>
+              <td>اسم يمني أصيل يعطي ثقة بالجودة</td>
+              <td>حضور رقمي ضعيف في وتقييمات ضعيفة</td>
+              <td>لازم نوصل رسالة انه (الشيف يمني)</td>
+            </tr>
+            <tr>
+              <td><strong> ومطعم بخاري</strong></td>
+              <td>ارقام قريبة من تقييمات مطعم اصالة</td>
+              <td>تنوع في القائمة</td>
+              <td>ليس متخصصاً بالمندي تحديداً</td>
+              <td>التخصص هو ميزتنا — أصالة = وجهة المندي الأولى</td>
+            </tr>
+            <tr>
+              <td><strong> ومطعم الجمرة</strong></td>
+              <td>ارقام قريبة من تقييمات مطعم اصالة</td>
+              <td>تنوع في المعصوب والعريكة -هوية بصرية قوية ومميزة</td>
+              <td>متخصصاً بنوع رز واحد</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="imp">
+          <strong>الفرق الحقيقي الذي يجب بناؤه:</strong>
+          . أصالة ستبيع <strong>تجربة</strong> — نظافة المطبخ، كرم الضيافة،
+          وجلسة عربية — لا يملكها أحد غيرها بنفس الأسلوب.
+        </div>
+      </div>
+
+      <!-- 3. DIAGNOSIS -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">3</span>تشخيص أسباب تراجع المبيعات
+        </div>
+        <p>
+          بناءً على تحليل التقييمات السلبية والواقع الميداني، المشاكل مرتبة حسب
+          الأثر:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>المشكلة</th>
+              <th>الأثر</th>
+              <th>الحل</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>الطعام يصل بارداً</strong> — ذُكر في 8+ تقييمات</td>
+              <td>السبب الأول للتقييمات السلبية</td>
+              <td>تقديم الطبق فور الإعداد، لا انتظار</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>لا يُقبل الدفع بالبطاقة</strong> — 3 زبائن قالوا "لن
+                أعود" بسببه
+              </td>
+              <td>خسارة زبائن بعد تجربة إيجابية</td>
+              <td>تفعيل الدفع بالبطاقة فوري</td>
+            </tr>
+            <tr>
+              <td><strong>أسلوب الموظفين</strong> — "ناشف"، "غير متعاون"</td>
+              <td>يضر أكثر من الطعام المتوسط</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>منافس اوضح بصرياً وفيزيائياً{بيت الشواية} </strong>
+              </td>
+              <td>يلتقط المرور قبل الصعود</td>
+              <td>لافتات توجيهية من الشارع + فيديو الطريق</td>
+            </tr>
+            <tr>
+              <td><strong>(مهم جداً جداً)السوشيال ميديا متوقفة</strong></td>
+              <td>ضعف الحضور الذهني للعلامة</td>
+              <td>ج دول نشر منتظم لا يتوقف</td>
+            </tr>
+            <tr>
+              <td><strong>لا طبق بطل واضح</strong></td>
+              <td>الزبون محتار "ماذا نطلب؟"</td>
+              <td>تثبيت "صحن أصالة العائلي" كطبق رئيسي</td>
+            </tr>
+            <tr>
+              <td><strong>تضارب بيانات Yandex</strong></td>
+              <td>زبائن يتصلون برقم خاطئ</td>
+              <td>تصحيح فوري في الأسبوع الأول</td>
+            </tr>
+            <tr>
+              <td><strong>لا يوجد نظام لمعرفة رأي الزبون</strong></td>
+              <td>المشاكل تتكرر بدون أن يعلم أحد</td>
+              <td>متابعة ما بعد البيع + طلب تقييم</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="imp">
+          أكثر من 60% من المشاكل يمكن حلها بدون تكلفة تقريباً — فقط تدريب
+          الستاف، ضبط سخونة الاكل وتفعيل الدفع بالبطاقة.
+        </div>
+      </div>
+
+      <!-- 4. POSITIONING -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">4</span>التموضع والرسائل الأساسية
+        </div>
+        <div class="imp" style="font-size: 16px">
+          "اختراع سلوغان خاص بالمطعم"
+        </div>
+        <p>
+          أنت تبيع
+          <strong>تجربة كرم عربية</strong>
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>الرسالة</th>
+              <th>كيف تُقال للزبون؟</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>الأكل أصيل ويمني حقيقي</td>
+              <td>
+                "شيف يمني، طبخ بطريقة المندي الأصيل منذ سنوات — مش فقط مطعم
+                سياحي."
+              </td>
+            </tr>
+            <tr>
+              <td>المكان للعائلة والعزائم</td>
+              <td>"جلسات عربية على الأرض، تناسب العائلات والعزائم الكبيرة."</td>
+            </tr>
+            <tr>
+              <td>سهل ومحدد الموقع</td>
+              <td>
+                "كايا شهير، Park Mavera 2، الطابق الثاني — توصيل وسفري وحجز."
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 5. GOALS -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">5</span>الأهداف المتوقعة
+        </div>
+        <div class="goal-row">
+          <div class="gbox">
+            <span class="gval ok">+20%</span>
+            <div class="glbl">زيادة طلبات الواتساب والتوصيل — 30 يوم</div>
+          </div>
+          <div class="gbox">
+            <span class="gval ok">136+</span>
+            <div class="glbl">تقييم 5-نجوم جديد للوصول لـ4.5</div>
+          </div>
+
+          <div class="gbox">
+            <span class="gval ok">×3</span>
+            <div class="glbl">مضاعفة نشاط السوشيال ميديا</div>
+          </div>
+          <div class="gbox">
+            <span class="gval warn">20</span>
+            <div class="glbl">شركة/ورشة مستهدفة B2B</div>
+          </div>
+          <div class="gbox">
+            <span class="gval warn">2</span>
+            <div class="glbl">مؤثر محلي يُدعى لغداء مجاني او بقابل مادي</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. OPERATIONAL PLAN -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">6</span>خطة العمل التفصيلية (4 محاور)
+        </div>
+
+        <h3>المحور الأول — داخل المطعم (الأساس قبل أي إعلان)</h3>
+        <ol class="steps">
+          <li>
+            <strong>تصحيح البيانات فوراً:</strong> توحيد الاسم والرقم والهوية
+            البصرية والعنوان على Google وInstagram وTikTok وFacebook وYandex
+            وQRList وTrendyol.
+          </li>
+          <li>
+            <strong>تفعيل الدفع بالبطاقة:</strong> أولوية قصوى — ثلاثة زبائن
+            رحلوا ولن يعودوا بسببها.
+          </li>
+          <li><strong>تدريب الموظفين:</strong> أسلوب استقبال موحد .</li>
+          <li>
+            <strong>حل مشكلة برودة الطعام:</strong> الطبق يُقدَّم مباشرة بعد
+            الإعداد بلا انتظار، أو يُغطّى بشكل صحيح.
+          </li>
+          <li>
+            <strong>فتح سجل مبيعات يومي:</strong> عدد الطلبات + مصدرها
+            (صالة/واتساب/توصيل) + قيمتها — هذا هو الأساس لكل قرار.
+          </li>
+          <li>
+            <strong>اليوم الميداني:</strong> جلسة يوم كامل داخل المطعم لرصد
+            الطابور، زمن الخدمة، ومشاكل الستاف.
+          </li>
+          <li>
+            <strong>لافتة توجيهية من الشارع:</strong> سهم واضح "مطعم أصالة ⬆
+            الطابق الثاني" يُرى من الخارج قبل الدخول.
+          </li>
+          <li>
+            <strong>ردّ على كافة تقييمات Google القديمة:</strong> اعتذار للسلبي
+            وشكر للإيجابي — خلال أسبوع واحد.
+          </li>
+          <li>
+            <strong>تجهيز صحن أصالة العائلي:</strong> رز + دجاج + خيار لحم +
+            سلطات + شاي — للـ 3-4 أشخاص — بسعر واضح.
+          </li>
+        </ol>
+
+        <h3>المحور الثاني — المحتوى وأنواع التصوير</h3>
+        <p>
+          في السوق التنافسي، من يحكي قصته أفضل يكسب. إليك أنواع الفيديوهات التي
+          تصنع الفرق:
+        </p>
+
+        <div class="vgrid">
+          <div class="vcard asmr">
+            <div class="vtype" style="color: #7a4800">ASMR — دغدغة الحواس</div>
+            <div class="vtitle">صوت الطعام يبيع قبل الصورة</div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+              تصوير مقرّب جداً مع صوت طبيعي: صوت سكب المرق الساخن على الرز، صوت
+              تقطيع اللحم الطري، صوت تكسّر جلد الدجاج المحمر.
+              <strong>بدون موسيقى — الصوت الطبيعي أقوى.</strong>
+            </div>
+          </div>
+          <div class="vcard pov">
+            <div class="vtype" style="color: #1a3e7a">POV — من عين الزبون</div>
+            <div class="vtitle">يجعل المشاهد يشعر أنه داخل المطعم</div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+
+              الكاميرا تتحرك كأنها عين الزبون: من باب المطعم، الاستقبال الحار،
+              الجلوس على الأرض، نزول الصينية الضخمة، وأول لقمة باليد.
+            </div>
+          </div>
+          <div class="vcard bts">
+            <div class="vtype" style="color: #1a5a18">
+              خلف الكواليس — The Process
+            </div>
+            <div class="vtitle">يبني الثقة ويرد على الشكوك</div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+
+              رحلة اللحم من المورد إلى طنجرة المطبخ. الشيف يُخرج اللحم وسط
+              البخار. نظافة المطبخ في الصباح .
+            </div>
+          </div>
+          <div class="vcard edu">
+            <div class="vtype" style="color: #4a1070">تعليمي — Expertise</div>
+            <div class="vtitle">يجعل أصالة مرجعاً لا مجرد مطعم</div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+
+              "ما الفرق بين المندي والمضغوط والمدفون والزربيان؟" "لماذا نستخدم
+              هذا النوع من الأرز؟" "سر بهارات الشيف — بدون كشف الوصفة."
+            </div>
+          </div>
+          <div class="vcard cmp">
+            <div class="vtype" style="color: #7a1040">مقارنة — Comparison</div>
+            <div class="vtitle">يشرك الجمهور ويرفع التفاعل</div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+
+              "مندي ولا مضغوط؟ — اكتب اختيارك." "الأرز البشاوري ولا أرز المندي؟"
+              يطرح سؤالاً ويدع الناس يجيبون — التفاعل يوسّع الانتشار.
+            </div>
+          </div>
+          <div class="vcard soc">
+            <div class="vtype" style="color: #0a4a58">
+              اجتماعي — Social Proof
+            </div>
+            <div class="vtitle">الناس تثق بالناس أكثر من الإعلانات</div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+
+              لقطات لعائلات تجتمع حول الصينية (بإذنهم). زبون سعيد يقول كلمتين
+              بشكل طبيعي وعفوي. لقطات المصلين الخارجين من صلاة الجمعة يتوجهون
+              للمطعم.
+            </div>
+          </div>
+          <div class="vcard promo">
+            <div class="vtype" style="color: #7a3800">
+              ترويجي ذكي — Smart Promo
+            </div>
+            <div class="vtitle">يدفع للطلب بدون أن يبدو إعلاناً</div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+
+              "تجهيزات العزائم لنهاية الأسبوع — تواصلوا معنا قبل الخميس." "صحن
+              أصالة العائلي — يكفي 4 أشخاص." القاعدة: عرض واضح + سعر + كيف تطلب
+              — في 15 ثانية.
+            </div>
+          </div>
+          <div class="vcard promo">
+            <div class="vtype" style="color: #7a3500">
+              Match-Cut — القطع المتطابق
+            </div>
+            <div class="vtitle">انتقال سينمائي يوقف التمرير</div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+
+              الشيف يرمي البهارات في الهواء في المطبخ — وبدون قطع تسقط نفس
+              البهارات على الطبق أمام الزبون. لقطتان تصبحان لقطة واحدة متدفقة.
+              <strong>الهدف: إظهار الاحترافية .</strong>
+            </div>
+          </div>
+          <div class="vcard promo">
+            <div class="vtype" style="color: #3a1880">
+              Micro-Doc — الوثائقي المصغر
+            </div>
+            <div class="vtitle">قصة 45 ثانية تعطي المطعم بعداً تاريخياً</div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+
+              بصوت راوٍ(overvoice) هادئ مع لقطات للمطبخ والتحضير: ""
+              <strong>الهدف: بناء العراقة والمصداقية.</strong>
+            </div>
+          </div>
+          <div class="vcard promo">
+            <div class="vtype" style="color: #303030">
+              Cinematic B-Roll — السينمائي
+            </div>
+            <div class="vtitle">
+              لقطات بطيئة بإضاءة درامية تقول "هذا مطعم يهتم بالتفاصيل"
+            </div>
+            <div class="vdesc">
+              <strong>مثال :</strong>
+
+              الزعفران ينحل في الماء ببطء. السمن يسيل على الأرز. المرق يُسكب
+              بخيط رفيع. لا كلام — فقط صور تتحدث بلغة الجودة والاحتراف.
+            </div>
+          </div>
+        </div>
+
+        <h3>المحور الثالث — الواتساب وقاعدة العملاء</h3>
+        <ol class="steps">
+          <li>تجهيز ردود ترحيب وطلب جاهزة — تُرسل فوراً لكل من يكتب.</li>
+          <li>تصنيف الأرقام: بلاتينيوم / جديد / عائلات / عزائم / خامل.</li>
+          <li>
+            Broadcast أسبوعي واحد فقط — عرض الخميس للجمعة أو رسالة استرجاع.
+          </li>
+          <li>رسالة بعد كل طلب + رابط تقييم Google.</li>
+          <li>خصم 5% لأول طلب واتساب.</li>
+          <li>تشجيع تصوير حالات واتساب مقابل لبن بخيار مجاني.</li>
+        </ol>
+
+        <div class="script">
+          <span class="slbl">رسالة الترحيب</span>
+          أهلاً وسهلاً في مطعم أصالة — Park Mavera 2، الطابق الثاني. كيف نخدمكم؟
+          (دليفري / سفري / حجز / عزيمة)
+        </div>
+
+        <div class="script">
+          <span class="slbl">رسالة ما بعد البيع</span>
+          وصل طلبكم بسلامة؟ نأمل أن يعجبكم الأكل. رأيكم يهمنا كثيراً: [رابط
+          التقييم على Google]
+        </div>
+
+        <h3>أتمتة الواتساب — ما يمكن تشغيله تلقائياً</h3>
+        <p>
+          بدل ما موظف يكتب كل رد يدوياً، يمكن برمجة الواتساب ليرسل الردود
+          والحملات تلقائياً بدون تدخل بشري.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>ما يُؤتمَت</th>
+              <th>كيف يعمل</th>
+              <th>النتيجة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>رسالة الترحيب</td>
+              <td>بمجرد أن يكتب الزبون أي كلمة ترسل الرسالة فوراً</td>
+              <td>لا انتظار، تحويل فوري للطلب</td>
+            </tr>
+            <tr>
+              <td>رسالة ما بعد البيع</td>
+              <td>بعد تأكيد الطلب بساعتين ترسل رسالة "كيف كان الطعام؟"</td>
+              <td>تقييمات Google تلقائية</td>
+            </tr>
+            <tr>
+              <td>Broadcast أسبوعي</td>
+              <td>يُجدوَل مسبقاً ويُرسل للقائمة كل خميس مساءً</td>
+              <td>عرض الجمعة يصل بدون تذكير يدوي</td>
+            </tr>
+            <tr>
+              <td>رسالة استرجاع الخامل</td>
+              <td>أي رقم لم يتفاعل 30 يوماً يستقبل رسالة  تلقائياً</td>
+              <td>استرجاع عملاء بدون جهد</td>
+            </tr>
+            <tr>
+              <td>تصنيف الزبائن</td>
+              <td>
+                بناءً على عدد الطلبات يُصنَّف الزبون تلقائياً (جديد/دائم/خامل)
+              </td>
+              <td>عروض مخصصة لكل شريحة</td>
+            </tr>
+          </tbody>
+        </table>
+     
+
+        <h3>المحور الرابع — الشراكات والتوسع B2B</h3>
+        <ol class="steps">
+          <li>
+            <strong>حصر 20 شركةاو مكتب وورشة في منطقة كايا شهير</strong> لعمل
+            قائمة استهداف.
+          </li>
+          <li>
+            <strong>تجهيز "صناديق التذوق":</strong> تغليف حراري مميز + رسالة
+            بالاسم — يُرسل كنموذج مجاني لصاحب كل شركة.
+          </li>
+          <li>
+            عرض B2B: طلبيات من 5 وجبات وأكثر بخصم خاص + توصيل داخل المبنى.
+          </li>
+          <li>التواصل مع 2 او اكثر من المؤثرين المحليين في باشاك شهير لدعوة غداء</li>
+        </ol>
+      </div>
+
+      <!-- 7. DUAL WEEKLY CALENDAR -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">7</span>جدول العمل الأسبوعي — مزدوج (خلف
+          الكواليس + الواجهة)
+        </div>
+        <p>كل يوم له مهمة تشغيلية داخلية ومنشور خارجي للجمهور.</p>
+
+        <h3>أنواع المحتوى وعددها الأسبوعي</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>النوع</th>
+              <th>ما هو؟</th>
+              <th>كم في الأسبوع؟</th>
+              <th>متى تستخدمه؟</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Reel (فيديو)</strong></td>
+              <td>فيديو قصير متحرك 15-60 ثانية</td>
+              <td>3</td>
+              <td>تجهيز فيديو "تجويعي"، خلف الكواليس، مقارنات، ASMR</td>
+            </tr>
+            <tr>
+              <td><strong>Post (صورة ثابتة)</strong></td>
+              <td>صورة عالية الجودة لطبق أو عرض</td>
+              <td>2</td>
+              <td>طبق احترافي، سعر واضح، عرض يومي</td>
+            </tr>
+            <tr>
+              <td><strong>Carousel (شرائح)</strong></td>
+              <td>عدة صور تمرر بالإصبع</td>
+              <td>1</td>
+              <td>"5 أسباب تزور أصالة"، الفرق بين الأطباق، المنيو مصور</td>
+            </tr>
+            <tr>
+              <td><strong>Story (قصة)</strong></td>
+              <td>تختفي بعد 24 ساعة</td>
+              <td>9-14 (1-2 يومياً)</td>
+              <td>طبق اليوم، عرض سريع، رأي زبون، دعوة جمعة، حالة الواتساب</td>
+            </tr>
+            <tr>
+              <td><strong>Highlight (مثبتة)</strong></td>
+              <td>Stories محفوظة للأبد في الحساب</td>
+              <td>تُرتَّب مرة واحدة</td>
+              <td>المنيو، الموقع، العروض، العزائم، التوصيل، آراء العملاء</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="note">
+          المعادلة الأسبوعية:
+          <strong
+            >3 Reels + 2 Posts + 1 Carousel + 9-14 Stories = 15-20 قطعة محتوى
+            أسبوعياً.</strong
+          >
+          هذا لا يعني يوماً بيوم — يمكن تصوير الأسبوع كله في يوم واحد ثم نشره
+          تدريجياً.
+        </div>
+
+        <h3>إعلان تصميم Broadcast — حملة Broadcast مصوّرة</h3>
+        <p>
+          بجانب رسائل الواتساب النصية، يُصمَّم منشور جرافيك أسبوعي واحد (عرض أو
+          طبق بارز) ويُرسل لقائمة الواتساب الكاملة كصورة. الصورة أسرع قراءة من
+          النص وتُشارَك بسهولة بين الأصدقاء.
+        </p>
+        <div class="note">
+          التصميم يكون بسيطاً ومباشراً: اسم الطبق + الصورة + السعر + رقم الطلب.
+          بدون زخرفة زائدة.
+        </div>
+
+        <h3>حملة استهداف الأتراك والشيشان — بالتركي</h3>
+        <p>
+          باشاك شهير وكايا شهير تضمان شريحة كبيرة من الأتراك والشيشان والجنسيات الاخرى غير العربية. هذه
+          الشريحة لم تجرب اصالة بعد — والفضول يمكن تحويله لزبائن.
+          مثل الجلسات العربية كثقافة مختلفة
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>الأداة</th>
+              <th>المحتوى</th>
+              <th>الهدف</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Reel مترجم</td>
+              <td>فيديو الطبق مع نص تركي بسيط في الأسفل</td>
+              <td>فضول ثقافي يدفع للتجربة</td>
+            </tr>
+            <tr>
+              <td>إعلان ممول بالتركي</td>
+              <td>
+                Kayaşehir'de gerçek Arap mutfağı — Mandi, Madhghoot, Zurbian.
+                Aile oturma alanı. 📍Park Mavera 2
+              </td>
+              <td>وصول لمن لا يتكلم العربية</td>
+            </tr>
+            <tr>
+              <td>Cross-Culture Video</td>
+              <td>شخص تركي يجرب المضغوط لأول مرة — ردة فعل طبيعية وصادقة</td>
+              <td>انتشار محلي</td>
+            </tr>
+          </tbody>
+        </table>
+        <table class="dual-cal">
+          <thead>
+            <tr>
+              <th style="width: 80px">اليوم</th>
+              <th>خلف الكواليس — مهام الفريق</th>
+              <th>الواجهة — ما يراه الجمهور</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="day-tag">السبت</span></td>
+              <td>
+                الإشراف على تصوير تفاصيل المطبخ والنظافة واستلام اللحوم الطازجة.
+              </td>
+              <td>
+                <strong>Reel (POV):</strong> فيديو يبدأ من باب المطعم — استقبال،
+                جلوس، نزول صينية مندي ضخمة.
+              </td>
+            </tr>
+            <tr>
+              <td><span class="day-tag">الأحد</span></td>
+              <td>
+                الرد على كافة تقييمات Google القديمة (اعتذار للسيئ وشكر للجيد).
+              </td>
+              <td>
+                <strong>Reel (تعليمي):</strong> الشيف يشرح سر خلطة البهارات
+                اليمنية بدون كشف السر الكامل.
+              </td>
+            </tr>
+            <tr>
+              <td><span class="day-tag">الإثنين</span></td>
+              <td>تدريب الموظفين على أسلوب الاستقبال الموحد.</td>
+              <td>
+                <strong>Reel (ASMR):</strong> فيديو 10 ثوانٍ لسكب المرق الحار
+                على أرز المندي — يتبعه اكل باليد او بالملعقة .
+              </td>
+            </tr>
+            <tr>
+              <td><span class="day-tag">الثلاثاء</span></td>
+              <td>حصر 20 شركة وورشة في كايا شهير لقائمة الاستهداف B2B.</td>
+              <td>
+                <strong>Story:</strong> عملية تنظيف وتحضير المطعم في الصباح
+                (يثبت النظافة).
+              </td>
+            </tr>
+            <tr>
+              <td><span class="day-tag">الأربعاء</span></td>
+              <td>
+                تجهيز "صناديق التذوق" الفخمة للشركات (تغليف حراري + رسالة).
+              </td>
+              <td>
+                <strong>Reel (مقارنة):</strong> "مندي ولا مضغوط؟" — فيديو سريع
+                يقارن بين النوعين ويطلب رأي الجمهور.
+              </td>
+            </tr>
+            <tr>
+              <td><span class="day-tag">الخميس</span></td>
+              <td>التنسيق مع 2 من المؤثرين المحليين لدعوة غداء غير مدفوعة.</td>
+              <td>
+                <strong>Reel (ترويجي):</strong> فيديو قصير يركز على "تجهيزات
+                العزائم" لنهاية الأسبوع.
+              </td>
+            </tr>
+            <tr>
+              <td><span class="day-tag">الجمعة</span></td>
+              <td>
+                مراجعة أداء الإعلانات وحركة الزوار خلال الأسبوع — تقرير سريع.
+              </td>
+              <td>
+                <strong>Story (اجتماعي):</strong> لقطات المصلين الخارجين من صلاة
+                الجمعة يتوجهون للمطعم.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 8. BRAND GUIDELINES -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">8</span>الهوية البصرية الموحدة (Brand
+          Guidelines)
+        </div>
+        <p>
+          قبل أي تصميم أو منشور، يجب أن يكون كل شيء يخرج من حساب أصالة بنفس
+          اللغة البصرية. الزبون يجب أن يتعرف على أصالة من التصميم قبل أن يقرأ
+          الاسم.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>العنصر</th>
+              <th>المعيار</th>
+              <th>لماذا؟</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>الألوان الأساسية</strong></td>
+              <td>الذهبي، البني الداكن، العنابي، الأبيض الكريمي</td>
+              <td>تعكس الدفء والأصالة العربية، وتشهّي الطعام بصرياً</td>
+            </tr>
+            <tr>
+              <td><strong>الخط العربي</strong></td>
+              <td>خط عربي كلاسيكي حديث — Modern Kufi أو ما يشابهه</td>
+              <td>يعطي هوية راقية بعيدة عن الخطوط الرخيصة الشائعة</td>
+            </tr>
+            <tr>
+              <td><strong>الصور</strong></td>
+              <td>إضاءة دافئة ذهبية، خلفية داكنة أو خشبية، تفاصيل مقرّبة</td>
+              <td>تجعل الطبق يبدو فاخراً وشهياً</td>
+            </tr>
+            <tr>
+              <td><strong>العروض</strong></td>
+              <td>
+                عروض القيمة المضافة فقط: توصيل مجاني، ترقية حجم الصينية، ضيافة
+                قهوة أو حلى
+              </td>
+              <td>
+                العروض الرخيصة "اشتري 1 واحصل على 1" تضرب هوية المطعم وتخفض
+                قيمته
+              </td>
+            </tr>
+            <tr>
+              <td><strong>نبرة الكتابة</strong></td>
+              <td>
+                دافئة وراقية — لا مبالغة في النقاط والرموز — عربي فصيح بسيط
+              </td>
+              <td>تعكس احترافية وثقة بالنفس</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 9. 30-DAY CONTENT CALENDAR -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">9</span>تقويم المحتوى — 30 يوماً
+        </div>
+        <p>
+          جدول مكثف قابل للتصوير في 4 أيام إنتاج شهرياً ثم جدولة النشر طوال
+          الشهر.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>اليوم</th>
+              <th>النوع</th>
+              <th>الفكرة المحورية</th>
+              <th>الهدف</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Cinematic B-Roll</td>
+              <td>
+                "في قلب كايا شهير.. نحن هنا" — لقطات ماكرو للأرز واللحم بإضاءة
+                ذهبية
+              </td>
+              <td>فرض الهيبة والهوية</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Micro-Doc</td>
+              <td>
+                "سر الحفرة" — رحلة اللحم من المورد إلى الحفرة وصولاً للطبق
+              </td>
+              <td>بناء الثقة والعراقة</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>ASMR</td>
+              <td>
+                لحن الجوع — صوت تقطيع الدجاج المحمر وغرف الأرز بدون موسيقى
+              </td>
+              <td>إثارة الجوع الفوري</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>POV</td>
+              <td>"مقعدك محجوز" — من الباب للصينية من منظور الزبون</td>
+              <td>جعل المشاهد يشعر أنه داخل المطعم</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Match-Cut</td>
+              <td>البهارات تُرمى في المطبخ وتسقط على الطبق أمام الزبون</td>
+              <td>الاحترافية البصرية</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Post (صورة)</td>
+              <td>صورة احترافية لصحن أصالة العائلي مع السعر</td>
+              <td>وضوح العرض الرئيسي</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>خلف الكواليس</td>
+              <td>"صباح العمل" — تسريع تجهيز الصالة واستلام اللحوم الطازجة</td>
+              <td>إثبات النظافة والالتزام</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>تعليمي</td>
+              <td>"ما الفرق بين المندي والمضغوط والمدفون؟" — الشيف يشرح</td>
+              <td>أصالة = مرجع المندي</td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td>POV (شركات)</td>
+              <td>موظف يفتح علبة توصيل أصالة في مكتبه ويتصاعد البخار</td>
+              <td>استهداف شريحة B2B</td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>Carousel</td>
+              <td>"5 أسباب تزور أصالة هذا الأسبوع" — شرائح متسلسلة</td>
+              <td>محتوى يُحفظ ويُشارَك</td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>Cinematic B-Roll</td>
+              <td>
+                "الذهب الأحمر" — الزعفران ينحل في الماء ببطء ويُسكب على الأرز
+              </td>
+              <td>إبراز جودة المكونات</td>
+            </tr>
+            <tr>
+              <td>12</td>
+              <td>ASMR</td>
+              <td>صوت التغليف — طقطقة إغلاق العلب وسحب الشريط اللاصق</td>
+              <td>إثبات اهتمام التوصيل</td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>مقارنة</td>
+              <td>"مندي ولا مضغوط؟ اكتب اختيارك" — يطرح سؤالاً للتفاعل</td>
+              <td>رفع التعليقات والانتشار</td>
+            </tr>
+            <tr>
+              <td>14</td>
+              <td>خلف الكواليس</td>
+              <td>"إيقاع المطبخ" — الشيف يعطي أوامر وقت الذروة</td>
+              <td>السرعة لا تعني التنازل</td>
+            </tr>
+            <tr>
+              <td>15</td>
+              <td>Post (صورة)</td>
+              <td>صورة المعصوب بالعسل الطبيعي والقشطة</td>
+              <td>ترويج الحلويات</td>
+            </tr>
+            <tr>
+              <td>16</td>
+              <td>تعليمي</td>
+              <td>"أصول السحاوق اليمني" — الشيف يشرح التحضير</td>
+              <td>تعريف بالمنتجات الجانبية</td>
+            </tr>
+            <tr>
+              <td>17</td>
+              <td>Match-Cut</td>
+              <td>سكين الجزار تكمل حركتها لتقطع اللحم المستوي على الطبق</td>
+              <td>"طازج يومياً — ناضج كلياً"</td>
+            </tr>
+            <tr>
+              <td>18</td>
+              <td>اجتماعي</td>
+              <td>4 أيدٍ تمتد لصينية واحدة —  </td>
+              <td>بناء الثقة الاجتماعية</td>
+            </tr>
+            <tr>
+              <td>19</td>
+              <td>Micro-Doc</td>
+              <td>"وقود الإنجاز" — صينية أصالة تصل لورشة او مكتب في كايا شهير</td>
+              <td>استهداف الشركات والورش</td>
+            </tr>
+            <tr>
+              <td>20</td>
+              <td>Carousel</td>
+              <td>المنيو مصوّر — وجبات فردية / عائلية / عزائم مع الأسعار</td>
+              <td>مرجع سهل للطلب</td>
+            </tr>
+            <tr>
+              <td>21</td>
+              <td>POV</td>
+              <td>
+                "فنجان بعد الغداء" — يد العامل تضع شاي  أمام الزبون
+              </td>
+              <td>ضيافة الشاي علينا</td>
+            </tr>
+            <tr>
+              <td>22</td>
+              <td>Cinematic B-Roll</td>
+              <td>صينية 5 طلبات على طاولة جاهزة لاستلامها لمناسبة</td>
+              <td>استهداف العزائم الكبيرة</td>
+            </tr>
+            <tr>
+              <td>23</td>
+              <td>ASMR</td>
+              <td>المرق الكثيف يغلي ثم يُسكب في السلطانية الفخارية</td>
+              <td>    تجويع هدف نفسي</td>
+            </tr>
+            <tr>
+              <td>24</td>
+              <td>تعليمي</td>
+              <td>
+                "كيف تطلب كالمحترفين" — نصيحة المقدم: اخلط السحاوق مع المرق
+              </td>
+              <td>تفاعل وتشجيع على التجربة</td>
+            </tr>
+            <tr>
+              <td>25</td>
+              <td>Post (صورة)</td>
+              <td>تقييمات 5 نجوم من Google على خلفية من صور المطعم</td>
+              <td>السمعة والمصداقية</td>
+            </tr>
+            <tr>
+              <td>26</td>
+              <td>Match-Cut</td>
+              <td>
+                لقطات سريعة متتالية: مندي، مظبي، مدفون، عقدة لحم — على إيقاع
+                واحد
+              </td>
+              <td>تنوع المنيو</td>
+            </tr>
+            <tr>
+              <td>27</td>
+              <td>خلف الكواليس</td>
+              <td>فيديو أكل عفوي بالسيارة — يعلّق على الطعم بصدق</td>
+              <td>محتوى حقيقي يُشارَك</td>
+            </tr>
+            <tr>
+              <td>28</td>
+              <td>Micro-Doc</td>
+              <td>"شكر وتقدير" — لقطات الابتسامات داخل المطعم يوم الجمعة</td>
+              <td>نهاية الشهر بلمسة دافئة</td>
+            </tr>
+            <tr>
+              <td>29</td>
+              <td>اجتماعي</td>
+              <td>زبون متفاجئ يستلم هدية مجانية بمناسبة زيارته الدائمة</td>
+              <td>إبراز برنامج الولاء</td>
+            </tr>
+            <tr>
+              <td>30</td>
+              <td>Recap مونتاج</td>
+              <td>تجميع أقوى اللقطات من الشهر مع شعار أصالة في النهاية</td>
+              <td>"أصالة.. اسم على مسمى"</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="note">
+          يمكن تصوير مواد هذا الجدول كاملاً في 3-4 أيام إنتاج مكثفة داخل المطعم،
+          ثم جدولة المونتاج والنشر لضمان الاستمرارية بدون توقف.
+        </div>
+      </div>
+
+      <!-- 10. SMART ADS (was 8) -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">10</span>الإعلانات الذكية (بدون حرق المال)
+        </div>
+
+        <h3>نظام المبيعات — 3 مراحل</h3>
+        <ol class="steps">
+          <li>
+            <strong>المرحلة 1 — الوعي (التعريف):</strong>
+            فيديو "خلف الكواليس" أو ASMR قوي — يظهر لسكان باشاك شهير وكايا شهير
+            فقط في نطاق 5 كم. الهدف: يعرفون أن هناك مطعماً اسمه أصالة.
+          </li>
+          <li>
+            <strong>المرحلة 2 — الرغبة (العرض):</strong>
+            إعلان يظهر فقط لمن شاهد 50% من الفيديو الأول. يحتوي على عرض محدد:
+            "صحن أصالة العائلي — جلسة عربية — اطلب الآن."
+          </li>
+          <li>
+            <strong>المرحلة 3 — التحويل (الطلب):</strong>
+            إعلان "زر الواتساب" يظهر لمن تفاعل مع الإعلانين السابقين — أرخص
+            تكلفة ممكنة لأنه يستهدف جمهوراً جاهزاً.
+          </li>
+        </ol>
+        <table>
+          <thead>
+            <tr>
+              <th>الإعلان</th>
+              <th>الرسالة</th>
+              <th>الهدف</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>إعلان الموقع</td>
+              <td>"مطعم أصالة — Park Mavera 2، الطابق الثاني، كايا شهير"</td>
+              <td>تعريف الناس بالمكان</td>
+            </tr>
+            <tr>
+              <td>إعلان الطلب</td>
+              <td>"نصف دجاج مندي بـ 325 TL — اطلب الآن على الواتساب"</td>
+              <td>طلبات مباشرة</td>
+            </tr>
+            <tr>
+              <td>إعلان العائلة</td>
+              <td>"جلسة عربية وصحن أصالة العائلي"</td>
+              <td>زيارات نهاية الأسبوع</td>
+            </tr>
+            <tr>
+              <td>إعلان العزائم</td>
+              <td>"عندك عزيمة؟ نجهز لك الطلبية حسب العدد"</td>
+              <td>طلبات كبيرة</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 10. IDEAS BANK -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">11</span>بنك الأفكار — مرتّب حسب المرحلة
+        </div>
+
+        <h3>هذا الأسبوع — نتائج سريعة (بلا تكلفة تقريباً)</h3>
+        <div class="ideas-grid">
+          <div class="idea-item fast">
+            <div class="itag fast">فوري —</div>
+            <strong>فيديو تقطيع اللحم:</strong> لقطة مقرّبة — اللحم يُسحب عن
+            العظم ببطء — صوت طبيعي فقط.
+          </div>
+          <div class="idea-item fast">
+            <div class="itag fast">فوري —</div>
+            <strong>فيديو فتح القدر:</strong> البخار يطلع، الرائحة تملأ المكان،
+            اللحم فوق الرز — أقوى فيديو تشهيل.
+          </div>
+          <div class="idea-item fast">
+            <div class="itag fast">فوري —</div>
+            <strong>رسالة "":</strong> واتساب لكل زبون خامل أكثر من شهر —
+          </div>
+          <div class="idea-item fast">
+            <div class="itag fast">فوري —</div>
+            <strong>رسالة عرض الجمعة:</strong> كل خميس مساءً — تذكير ثابت يُحفظ
+            في ذهن الزبون كل جمعة.
+          </div>
+          <div class="idea-item fast">
+            <div class="itag fast">فوري —</div>
+            <strong>فيديو "كيف تصلنا":</strong> من الشارع للطابق الثاني — يُثبّت
+            كأول منشور في Instagram.
+          </div>
+          <div class="idea-item fast">
+            <div class="itag fast">فوري —</div>
+            <strong>رد على كل تقييمات Google:</strong> اعتذار محترم للسلبي + شكر
+            حار للإيجابي — خلال أسبوع.
+          </div>
+        </div>
+
+        <h3>أفكار إبداعية — ملاحقة الترندات والذكاء الاصطناعي</h3>
+        <div class="ideas-grid">
+          <div class="idea-item fast">
+            <div class="itag fast">فكرة ترند — قابلة للتنفيذ فوراً</div>
+            <strong>فيديو أكل عفوي بالسيارة:</strong> شخص من الفريق أو أحد
+            المعارف يأكل مندي أصالة بالسيارة بشكل طبيعي غير مُعدّ مسبقاً — يعلّق
+            على الطعم بصدق وعفوية. هذا النوع يُشارَك كثيراً لأنه يبدو حقيقياً
+            ولا يشبه الإعلان.
+          </div>
+          <div class="idea-item mid">
+            <div class="itag mid">فكرة ترند — أسبوعياً</div>
+            <strong>ملاحقة الترندات الصوتية:</strong> كل أسبوع يوجد صوت أو
+            موسيقى رائجة على Instagram وTikTok. نأخذ الصوت الرائج ونضع عليه لقطة
+            من المطبخ أو الطبق. المحتوى الذي يركب الترند يصل لجمهور أوسع بدون
+            تكلفة.
+          </div>
+          <div class="idea-item mid">
+            <div class="itag mid">ثابت — أسبوعياً</div>
+            <strong>قرافيك السوشيال ميديا الأسبوعي:</strong> تصميم بصري واحد
+            واضح لكل عرض أو طبق — يُستخدم في Posts وBroadcast الواتساب. نفس
+            الألوان والخط دائماً حتى يصبح الزبون يتعرف على أصالة من التصميم قبل
+            أن يقرأ الاسم.
+          </div>
+        </div>
+
+        <h3>خلال الشهر الأول</h3>
+        <div class="ideas-grid">
+          <div class="idea-item mid">
+            <div class="itag mid">الشهر الأول</div>
+            <strong>فيديو Cross-Culture:</strong> استضافة شخص تركي أو شيشاني
+            يجرب المضغوط لأول مرة — تصوير ردة فعله الحقيقية. يكسر حاجز التردد
+            عند الجمهور غير العربي ويحقق انتشاراً محلياً واسعاً.
+          </div>
+          <div class="idea-item mid">
+            <div class="itag mid">الشهر الأول</div>
+            <strong>وجه يُحفَظ للمطعم:</strong> إيجاد شخصية ثابتة تظهر في
+            المحتوى بانتظام — الشيف أو مدير المطعم. الزبون يرتبط بالإنسان قبل
+            الشعار.
+          </div>
+          <div class="idea-item mid">
+            <div class="itag mid">الشهر الأول</div>
+            <strong>كرت الولاء:</strong> 5 طلبات ← مشروب مجاني. 10 طلبات ← نصف
+            دجاج مجاني. الزبون يحمل الكرت في جيبه ويتذكر أصالة.
+          </div>
+          <div class="idea-item mid">
+            <div class="itag mid">الشهر الأول</div>
+            <strong>عرض الطلاب:</strong> نصف دجاج بـ275 TL بدل 325 إثنين-خميس —
+            يملأ أوقات الهدوء ويحول الطلاب لزبائن ثابتين.
+          </div>
+          <div class="idea-item mid">
+            <div class="itag mid">الشهر الأول</div>
+            <strong>نشر في جروبات العرب:</strong> فيسبوك وواتساب — "عرب إسطنبول"
+            وما شابهها — وصول مجاني لآلاف الأشخاص لا يعرفون المطعم بعد.
+          </div>
+        </div>
+
+        <h3>الشهر الثاني والثالث — أفكار تبني على الأساس</h3>
+        <div class="ideas-grid">
+          <div class="idea-item slow">
+            <strong>القدر الكبيرة عند مدخل المبنى:</strong> جسم بصري لا يمكن
+            تجاهله — بإذن إدارة المبنى.
+          </div>
+          <div class="idea-item slow">
+            <strong>ركن التصوير داخل المطعم:</strong> زاوية بديكور يمني أصيل
+            تحفّز الزبائن على التصوير ونشرها.
+          </div>
+          <div class="idea-item slow">
+            <strong>بطاقة "أحضر صديق":</strong> كل زبون يدل صديقاً ← يحصل على
+            خصم في زيارته القادمة.
+          </div>
+
+          <div class="idea-item slow">
+            <strong>لمسة في التوصيل:</strong> بخور صغير أو رسالة شكر مكتوبة
+            يدوياً مع كل طلب توصيل .
+          </div>
+          <div class="idea-item slow">
+            <strong>إعلانات مدفوعة كاملة:</strong> بعد جاهزية المحتوى والواتساب
+            — نظام الفنل 3 مراحل.
+          </div>
+        </div>
+      </div>
+
+      <!-- 11. ROADMAP -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">12</span>خارطة التنفيذ
+        </div>
+        <div class="tl">
+          <div class="tl-row">
+            <div class="tl-week">الأسبوع<br />1</div>
+            <div class="tl-body">
+              <strong>ترتيب الأساس:</strong>
+              توحيد البيانات على كل المنصات — تصحيح Yandex — تفعيل البطاقة —
+              تدريب الستاف — ردود Google القديمة — تجهيز صحن أصالة العائلي — QR
+              للتقييم — أول 10 فيديوهات — فتح سجل المبيعات.
+            </div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-week">الأسبوع<br />2</div>
+            <div class="tl-body">
+              <strong>التشغيل المكثف:</strong>
+              جدول نشر ثابت — Broadcast الواتساب الأسبوعي — بدء B2B وصناديق
+              التذوق — استضافة التركي/الشيشاني — توزيع عينة الجمعة — كرت الولاء
+              — اليوم الميداني.
+            </div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-week">الأسبوع<br />3-4</div>
+            <div class="tl-body">
+              <strong>التوسع والتثبيت:</strong>
+              تثبيت أفضل المحتوى وتكراره — رفع التقييمات — شراكات المؤثرين — ركن
+              التصوير — إعلانات مدفوعة مشروطة بجاهزية النتائج.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 12. KPIs -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">13</span>مؤشرات النجاح الأسبوعية
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>المؤشر</th>
+              <th>الهدف</th>
+              <th>كيف نقيسه</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>طلبات WhatsApp أسبوعياً</td>
+              <td>زيادة ثابتة كل أسبوع</td>
+              <td>عد يدوي + WhatsApp Business</td>
+            </tr>
+            <tr>
+              <td>العملاء العائدون</td>
+              <td>نسبة شهرية متصاعدة</td>
+              <td>CRM داخل قائمة الواتساب</td>
+            </tr>
+            <tr>
+              <td>متوسط قيمة الطلب</td>
+              <td>ارتفاع تدريجي</td>
+              <td>إجمالي المبيعات ÷ عدد الطلبات</td>
+            </tr>
+            <tr>
+              <td>تقييمات Google الجديدة</td>
+              <td>+40 / +60 / +80 شهرياً</td>
+              <td>Google Business Profile</td>
+            </tr>
+            <tr>
+              <td>مشاهدات Reels</td>
+              <td>تحديد أي نوع يشجع على الطلب</td>
+              <td>Instagram Insights</td>
+            </tr>
+            <tr>
+              <td>طلبات B2B والشركات</td>
+              <td>قناة ربح ثابتة</td>
+              <td>سجل منفصل</td>
+            </tr>
+            <tr>
+              <td>طلبات العزائم والمناسبات</td>
+              <td>فتح قناة ربح جديدة</td>
+              <td>سجل عزائم</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 13. WHAT WE NEED -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">14</span>ما نحتاجه من إدارة المطعم
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>المطلوب</th>
+              <th>السبب</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                صلاحيات كاملة على Instagram, TikTok, Facebook, Google, Yandex
+              </td>
+              <td>للنشر والرد والإحصاءات</td>
+            </tr>
+            <tr>
+              <td>تفعيل الدفع بالبطاقة</td>
+              <td>3 زبائن رحلوا ولن يعودوا بسببها</td>
+            </tr>
+            <tr>
+              <td>سجل مبيعات يومي مشترك</td>
+              <td>الأساس الوحيد لقياس ما إذا كانت الخطة تعمل</td>
+            </tr>
+            <tr>
+              <td>السماح بالتصوير داخل المطبخ والصالة</td>
+              <td>المحتوى الحقيقي أقوى من أي تصميم</td>
+            </tr>
+            <tr>
+              <td>تعيين شخص قرار واحد مسؤول</td>
+              <td>لاتخاذ قرارات سريعة دون تأخير</td>
+            </tr>
+            <tr>
+              <td>الموافقة على تجهيز صحن أصالة العائلي</td>
+              <td>الطبق الذي يُبنى عليه معظم الإعلانات</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 14. DECISION -->
+      <div class="sec">
+        <div class="sec-title">
+          <span class="sec-num">15</span>القرار المطلوب للبدء
+        </div>
+        <div class="imp" style="font-size: 15px; padding: 16px 18px">
+          <strong>أربعة قرارات فقط كافية للانطلاق:</strong>
+          <ol class="steps" style="margin-top: 10px">
+            <li>اعتماد الصلاحيات الرقمية الكاملة على كل المنصات.</li>
+            <li>فتح سجل مبيعات يومي يُملأ فعلاً.</li>
+            <li>تفعيل الدفع بالبطاقة.</li>
+            <li>الصبر على 4 أسابيع قبل الحكم على أي نتيجة.</li>
+          </ol>
+        </div>
+      </div>
+
+      <footer>
+        الخطة التسويقية الشاملة — مطعم مندي أصالة — كايا شهير، باشاك شهير —
+        إسطنبول
+      </footer>
+    </div>
+  </body>
+</html>
